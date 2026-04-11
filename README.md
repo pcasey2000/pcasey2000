@@ -73,10 +73,3 @@ I build scalable, secure infrastructure using Terraform, Ansible, and VMware (vS
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pcasey2000&show_icons=true&theme=dark&hide_border=true&count_private=true" height="160"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pcasey2000&layout=compact&theme=dark&hide_border=true" height="160"/>
-</p>
