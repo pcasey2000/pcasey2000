@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/Email-pcasey0002%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://linkedin.com/in/padraig-casey">
+  <a href="https://www.linkedin.com/in/padraig-casey">
     <img src="https://img.shields.io/badge/LinkedIn-padraig--casey-0077B5?style=flat&logo=linkedin&logoColor=white"/>
   </a>
 </p>
