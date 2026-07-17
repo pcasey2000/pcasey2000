@@ -1,7 +1,7 @@
 <h1 align="center">Pádraig Casey</h1>
 
 <p align="center">
-  <b>Graduate Software Engineer &nbsp;·&nbsp; DevOps &nbsp;·&nbsp; Cloud Infrastructure &nbsp;·&nbsp; IaC</b>
+  <b>Cloud Infrastructure Engineer &nbsp;·&nbsp; DevOps &nbsp;·&nbsp; Cloud Infrastructure &nbsp;·&nbsp; IaC</b>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ## About Me
 
-I'm a Graduate Software Engineer at **SITA** in Letterkenny, Ireland, focused on infrastructure automation, IaC, and DevOps.
+I'm an Associate Cloud Infrastructure Engineer at **SITA** in Letterkenny, Ireland, focused on infrastructure automation, IaC, and DevOps.
 I build scalable, secure infrastructure using Terraform, Ansible, and VMware (vSphere/VCD) — with a strong emphasis on compliance and reliability.
 
 - Building and maintaining production infrastructure in an enterprise aviation tech environment
